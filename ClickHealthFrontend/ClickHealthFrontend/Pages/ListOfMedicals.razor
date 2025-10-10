@@ -1,0 +1,198 @@
+﻿@page "/medical-contents"
+@using ClickHealthFrontend.Models
+@inject ClickHealthFrontend.Services.MedicalContentService ContentService
+
+<div class="container-fluid" style="width:100vw; max-width:100%; padding:0; margin:0;">
+    <div class="row">
+     
+        <!-- Main Content -->
+        <div class="col-md-9 p-4">
+            <h3 class="mb-2">List of Medical Contents</h3>
+            <p class="text-muted mb-4">Manage medical content by category</p>
+
+            <!-- Tabs -->
+            <ul class="nav nav-tabs mb-4">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Approved</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Rejected</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Pending</a>
+                </li>
+            </ul>
+
+            <!-- Table -->
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Medical Name</th>
+                            <th>Content Language</th>
+                            <th>Description</th>
+                            <th>View PDF</th>
+                            <th>View Video</th>
+                            <th>End Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Diabetes</td>
+                            <td>English</td>
+                            <td>Comprehensive guide on diabetes managem...</td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-secondary">
+                                    <i class="bi bi-file-pdf"></i> View PDF
+                                </button>
+                            </td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-secondary">
+                                    <i class="bi bi-play-circle"></i> View Video
+                                </button>
+                            </td>
+                            <td>2025-12-31</td>
+                            <td>
+                                <button class="btn btn-sm btn-link text-dark">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-sm btn-link text-danger">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Cardiac</td>
+                            <td>Hindi</td>
+                            <td>हृदय रोग की रोकथाम और प्रबंधन के लिए व्यापक ...</td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-secondary">
+                                    <i class="bi bi-file-pdf"></i> View PDF
+                                </button>
+                            </td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-secondary">
+                                    <i class="bi bi-play-circle"></i> View Video
+                                </button>
+                            </td>
+                            <td>2025-11-30</td>
+                            <td>
+                                <button class="btn btn-sm btn-link text-dark">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-sm btn-link text-danger">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@code {
+    private List<MedicalContentList> contents = new();
+    private string selectedTab = "Approved";
+    private bool isLoading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadContentsAsync();
+    }
+
+    private async Task LoadContentsAsync()
+    {
+        isLoading = true;
+        contents = await ContentService.GetContentsByStatusAsync(selectedTab);
+        isLoading = false;
+    }
+
+    private async Task SelectTabAsync(string tab)
+    {
+        selectedTab = tab;
+        await LoadContentsAsync();
+    }
+}
+
+
+
+<style>
+    .sidebar {
+        border-right: 1px solid #dee2e6;
+        width: 300px;
+        min-width: 300px;
+    }
+
+        .sidebar h5 {
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+
+    .nav-link {
+        color: #6c757d;
+        padding: 0.75rem 1rem;
+        border-radius: 0.375rem;
+        margin-bottom: 0.25rem;
+        transition: all 0.2s;
+    }
+
+        .nav-link:hover {
+            background-color: #e9ecef;
+            color: #212529;
+        }
+
+        .nav-link.active {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        .nav-link i {
+            margin-right: 0.5rem;
+        }
+
+    .table th {
+        font-weight: 500;
+        font-size: 0.9rem;
+        color: #6c757d;
+        border-bottom: 2px solid #dee2e6;
+    }
+
+    .table td {
+        vertical-align: middle;
+        font-size: 0.9rem;
+    }
+
+    .btn-sm {
+        font-size: 0.85rem;
+    }
+
+    .nav-tabs .nav-link {
+        color: #6c757d;
+        border: none;
+        padding: 0.75rem 1.5rem;
+    }
+
+        .nav-tabs .nav-link.active {
+            color: #212529;
+            background-color: transparent;
+            border-bottom: 2px solid #0d6efd;
+            font-weight: 500;
+        }
+
+    .lovable-badge {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #000;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+</style>

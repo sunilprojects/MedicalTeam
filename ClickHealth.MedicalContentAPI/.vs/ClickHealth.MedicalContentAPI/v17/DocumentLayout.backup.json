@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\controllers\\medicalcontentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\controllers\\medicalcontentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\dtos\\approvecontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\dtos\\approvecontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\dtos\\rejectcontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\dtos\\rejectcontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\dtos\\uploadmedicalcontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\dtos\\uploadmedicalcontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\models\\medicalcontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\models\\medicalcontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\models\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\models\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|d:\\myworkplace\\healthcare\\clickhealth.medicalcontentapi\\clickhealth.medicalcontentapi\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185A94F1-10A3-4BF4-AFFB-267AFAD92C04}|ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.csproj|solutionrelative:clickhealth.medicalcontentapi\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UploadMedicalContentDto.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Dtos\\UploadMedicalContentDto.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Dtos\\UploadMedicalContentDto.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Dtos\\UploadMedicalContentDto.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Dtos\\UploadMedicalContentDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:04:13.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicalContentController.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Controllers\\MedicalContentController.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Controllers\\MedicalContentController.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Controllers\\MedicalContentController.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Controllers\\MedicalContentController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T01:53:36.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RejectContentDto.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Dtos\\RejectContentDto.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Dtos\\RejectContentDto.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Dtos\\RejectContentDto.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Dtos\\RejectContentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T04:53:51.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApproveContentDto.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Dtos\\ApproveContentDto.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Dtos\\ApproveContentDto.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Dtos\\ApproveContentDto.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Dtos\\ApproveContentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T04:53:30.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\appsettings.json",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\appsettings.json",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-09T01:54:01.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicalContent.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Models\\MedicalContent.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Models\\MedicalContent.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Models\\MedicalContent.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Models\\MedicalContent.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T01:56:09.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Program.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Program.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAA9wGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T01:53:00.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Models\\AuditLog.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Models\\AuditLog.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T01:55:49.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClickHealth.MedicalContentAPI.http",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.http",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.http",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.http",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-09T08:03:22.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MongoDBSettings.cs",
+              "DocumentMoniker": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Models\\MongoDBSettings.cs",
+              "RelativeDocumentMoniker": "ClickHealth.MedicalContentAPI\\Models\\MongoDBSettings.cs",
+              "ToolTip": "D:\\MyWorkPlace\\HealthCare\\ClickHealth.MedicalContentAPI\\ClickHealth.MedicalContentAPI\\Models\\MongoDBSettings.cs",
+              "RelativeToolTip": "ClickHealth.MedicalContentAPI\\Models\\MongoDBSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T04:56:02.101Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
