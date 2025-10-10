@@ -1,0 +1,184 @@
+﻿@page "/approval-workflow"
+@inject HttpClient Http
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-10 p-4">
+            <h3 class="mb-2">Approval Workflow</h3>
+            <p class="text-muted mb-4">Review and manage content approval status</p>
+
+            <!-- Filters -->
+            <div class="row mb-4">
+                <div class="col-md-4">
+                    <select class="form-select" @onchange="OnCreatorFilterChanged">
+                        <option value="">All Content Creators</option>
+                        @foreach (var c in creators)
+                        {
+                            <option value="@c">@c</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <select class="form-select" @onchange="OnTypeFilterChanged">
+                        <option value="">All Content Types</option>
+                        <option value="Video">Videos</option>
+                        <option value="PDF">PDFs</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <select class="form-select" @onchange="OnStatusFilterChanged">
+                        <option value="">All Status</option>
+                        <option value="Approved">Approved</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-responsive">
+                @if (approvalItems == null)
+                {
+                    <p><em>Loading...</em></p>
+                }
+                else if (!approvalItems.Any())
+                {
+                    <p>No uploaded contents found.</p>
+                }
+                else
+                {
+                    <table class="table table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Uploaded By</th>
+                                <th>Upload Date</th>
+                                <th>Content</th>
+                                <th>Status</th>
+                                <th>Approver</th>
+                                <th>Remarks</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in filteredItems)
+                            {
+                                <tr>
+                                    <td>@item.UploadedBy</td>
+                                    <td>@item.UploadDate.ToString("yyyy-MM-dd")</td>
+                                    <td>
+                                        <i class="bi bi-eye text-primary"></i> @item.Title
+                                    </td>
+                                    <td>
+                                        @if (item.Status == "Approved")
+                                        {
+                                            <span class="badge bg-primary">Approved</span>
+                                        }
+                                        else if (item.Status == "Rejected")
+                                        {
+                                            <span class="badge bg-danger">Rejected</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-warning text-dark">Pending</span>
+                                        }
+                                    </td>
+                                    <td>@item.Approver</td>
+                                    <td>@item.Remarks</td>
+                                    <td>
+                                        <select class="form-select form-select-sm" @onchange="(e) => OnStatusChange(item, e.Value?.ToString())">
+                                            <option selected>@item.Status</option>
+                                            <option value="Approved">Approve</option>
+                                            <option value="Rejected">Reject</option>
+                                            <option value="Pending">Pending</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private List<ApprovalItem> approvalItems = new();
+    private List<ApprovalItem> filteredItems = new();
+    private List<string> creators = new();
+
+    private string selectedCreator = "";
+    private string selectedType = "";
+    private string selectedStatus = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadData();
+    }
+
+    private async Task LoadData()
+    {
+        try
+        {
+            approvalItems = await Http.GetFromJsonAsync<List<ApprovalItem>>("http://localhost:5077/api/MedicalContent");
+
+            filteredItems = approvalItems;
+            creators = approvalItems.Select(x => x.UploadedBy).Distinct().ToList();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"❌ Error loading data: {ex.Message}");
+        }
+    }
+
+    private void OnCreatorFilterChanged(ChangeEventArgs e)
+    {
+        selectedCreator = e.Value?.ToString() ?? "";
+        ApplyFilters();
+    }
+
+    private void OnTypeFilterChanged(ChangeEventArgs e)
+    {
+        selectedType = e.Value?.ToString() ?? "";
+        ApplyFilters();
+    }
+
+    private void OnStatusFilterChanged(ChangeEventArgs e)
+    {
+        selectedStatus = e.Value?.ToString() ?? "";
+        ApplyFilters();
+    }
+
+    private void ApplyFilters()
+    {
+        filteredItems = approvalItems
+            .Where(x => (string.IsNullOrEmpty(selectedCreator) || x.UploadedBy == selectedCreator)
+                     && (string.IsNullOrEmpty(selectedType) || x.ContentType == selectedType)
+                     && (string.IsNullOrEmpty(selectedStatus) || x.Status == selectedStatus))
+            .ToList();
+    }
+
+    private async Task OnStatusChange(ApprovalItem item, string? newStatus)
+    {
+        if (string.IsNullOrEmpty(newStatus) || newStatus == item.Status)
+            return;
+
+        item.Status = newStatus;
+        item.Approver = "Dr. Reviewer";
+        item.Remarks = newStatus == "Approved" ? "Looks good" : "Needs revision";
+
+        await Http.PutAsJsonAsync($"http://localhost:5077/api/MedicalContent/{item.Id}/status", item);
+    }
+
+    public class ApprovalItem
+    {
+        public string Id { get; set; }
+        public string UploadedBy { get; set; }
+        public DateTime UploadDate { get; set; }
+        public string Title { get; set; }
+        public string ContentType { get; set; } // e.g., PDF / Video
+        public string Status { get; set; }
+        public string Approver { get; set; }
+        public string Remarks { get; set; }
+    }
+}

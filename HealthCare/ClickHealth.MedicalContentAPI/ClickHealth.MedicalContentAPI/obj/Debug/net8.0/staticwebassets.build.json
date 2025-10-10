@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mLSTDsdK7esCJ89hTpj4ZA5navuIoqTFMK8UWzl+zfQ=",
+  "Source": "ClickHealth.MedicalContentAPI",
+  "BasePath": "_content/ClickHealth.MedicalContentAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

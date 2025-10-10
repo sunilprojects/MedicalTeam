@@ -1,0 +1,137 @@
+﻿@page "/content-upload"
+@inject ClickHealthFrontend.Services.MedicalContentService MedicalService
+@using ClickHealthFrontend.Models
+
+<div class="container-fluid p-0">
+    <div class="row g-0">
+        <!-- Sidebar (same as before) -->
+        @* <div class="col-md-2 sidebar bg-light vh-100 p-0">
+            <div class="p-3">
+                <h5 class="fw-bold">Medical Team</h5>
+                <p class="text-muted small">Content Management</p>
+            </div>
+            <nav class="nav flex-column">
+                <a class="nav-link text-dark d-flex align-items-center px-3 py-2" href="#">
+                    <i class="bi bi-file-text me-2"></i>
+                    List of Medical Contents
+                </a>
+                <a class="nav-link text-white bg-primary d-flex align-items-center px-3 py-2" href="#">
+                    <i class="bi bi-upload me-2"></i>
+                    Content Upload
+                </a>
+            </nav>
+        </div> *@
+
+        <!-- Main Content -->
+        <div class="col-md-10 p-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <h3 class="fw-bold mb-2">Content Upload Form</h3>
+                    <p class="text-muted mb-4">Upload new medical content for approval</p>
+
+                    <EditForm Model="@formModel" OnValidSubmit="HandleSubmit">
+                        <DataAnnotationsValidator />
+                        <ValidationSummary />
+
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Medical Name</label>
+                                <InputText class="form-control" @bind-Value="formModel.Title" placeholder="Enter Medical Title" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Select Content Language</label>
+                                <InputSelect class="form-select" @bind-Value="formModel.Language">
+                                    <option value="">Select language</option>
+                                    <option value="English">English</option>
+                                    <option value="Spanish">Spanish</option>
+                                    <option value="French">French</option>
+                                </InputSelect>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Description</label>
+                            <InputText class="form-control" @bind-Value="formModel.Description" placeholder="Enter description details in brief" />
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Therapy</label>
+                            <InputText class="form-control" @bind-Value="formModel.Therapy" placeholder="Enter therapy name" />
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Content Type</label>
+                            <InputSelect class="form-select" @bind-Value="formModel.ContentType">
+                                <option value="">Select type</option>
+                                <option value="PDF">PDF</option>
+                                <option value="Video">Video</option>
+                            </InputSelect>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Upload File</label>
+                            <InputFile OnChange="HandleFileUpload" />
+                            @if (!string.IsNullOrEmpty(fileName))
+                            {
+                                <p class="text-success small mt-2">@fileName</p>
+                            }
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Expiry Date</label>
+                            <InputDate class="form-control" @bind-Value="formModel.ExpiryDate" />
+                        </div>
+
+                        <button type="submit" class="btn btn-primary px-4 py-2">Save and Submit</button>
+                    </EditForm>
+
+                    @if (!string.IsNullOrEmpty(message))
+                    {
+                        <div class="alert alert-info mt-3">@message</div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private MedicalContentUploadDto formModel = new();
+    private string fileName = string.Empty;
+    private string message = string.Empty;
+
+    private void HandleFileUpload(InputFileChangeEventArgs e)
+    {
+        var file = e.File;
+        if (file != null)
+        {
+            formModel.File = file;
+            fileName = file.Name;
+        }
+    }
+
+    private async Task HandleSubmit()
+    {
+        if (formModel.File == null)
+        {
+            message = "Please select a file to upload.";
+            return;
+        }
+
+        formModel.UploadedBy = "Admin"; // or current logged-in user
+        if (formModel.ExpiryDate == default)
+            formModel.ExpiryDate = DateTime.UtcNow.AddMonths(1); // default expiry
+
+        try
+        {
+            var result = await MedicalService.UploadContentAsync(formModel);
+            message = "✅ Upload successful!";
+            fileName = string.Empty;
+            formModel = new(); // reset form
+        }
+        catch (Exception ex)
+        {
+            message = $"❌ Upload failed: {ex.Message}";
+        }
+    }
+}
